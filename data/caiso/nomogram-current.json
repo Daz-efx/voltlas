@@ -1,53 +1,124 @@
 {
-  "updated_at": "2026-11-29T02:31:41.232Z",
+  "updated_at": "2026-11-29T08:37:45.062Z",
   "constraints": {
-    "345kV CLCR-DMND1": {
-      "constraint_name": "345kV CLCR-DMND1",
+    "7690-CONTRL-INYOKN_EXP_NG": {
+      "constraint_name": "INYOKN nomogram",
       "constraint_class": "nomogram",
       "kv": null,
       "oms_ref": null,
       "markets": {
         "RTM": {
-          "interval_start": "2026-11-29T02:30:00-00:00",
-          "interval_end": "2026-11-29T02:45:00-00:00",
-          "constraint_id": "345kV CLCR-DMND1",
-          "constraint_name": "345kV CLCR-DMND1",
+          "interval_start": "2026-11-29T07:45:00-00:00",
+          "interval_end": "2026-11-29T08:00:00-00:00",
+          "constraint_id": "7690-CONTRL-INYOKN_EXP_NG",
+          "constraint_name": "INYOKN nomogram",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "RTM",
-          "shadow_price": 37.17951,
-          "shadow_price_abs": 37.17951,
+          "shadow_price": -55.33579,
+          "shadow_price_abs": 55.33579,
           "binding": true,
-          "contingency_id": "PNM1 CLINESCO-DIAMNDTL 345 2",
-          "intervals_published": 3,
+          "contingency_id": "Base Case",
+          "intervals_published": 1,
           "peak": {
-            "shadow_price": 37.17951,
-            "shadow_price_abs": 37.17951,
+            "shadow_price": -55.33579,
+            "shadow_price_abs": 55.33579,
             "binding": true,
-            "interval_start": "2026-11-29T02:30:00-00:00"
+            "interval_start": "2026-11-29T07:45:00-00:00"
+          }
+        },
+        "DAM": {
+          "interval_start": "2026-11-29T08:00:00-00:00",
+          "interval_end": "2026-11-29T09:00:00-00:00",
+          "constraint_id": "7690-CONTRL-INYOKN_EXP_NG",
+          "constraint_name": "INYOKN nomogram",
+          "constraint_class": "nomogram",
+          "kv": null,
+          "oms_ref": null,
+          "market": "DAM",
+          "shadow_price": -36.58339,
+          "shadow_price_abs": 36.58339,
+          "binding": true,
+          "contingency_id": "Base Case",
+          "intervals_published": 24,
+          "peak": {
+            "shadow_price": -45.79632,
+            "shadow_price_abs": 45.79632,
+            "binding": true,
+            "interval_start": "2026-11-29T06:00:00-00:00"
           }
         }
       },
       "worst": {
-        "interval_start": "2026-11-29T02:30:00-00:00",
-        "interval_end": "2026-11-29T02:45:00-00:00",
-        "constraint_id": "345kV CLCR-DMND1",
-        "constraint_name": "345kV CLCR-DMND1",
+        "interval_start": "2026-11-29T07:45:00-00:00",
+        "interval_end": "2026-11-29T08:00:00-00:00",
+        "constraint_id": "7690-CONTRL-INYOKN_EXP_NG",
+        "constraint_name": "INYOKN nomogram",
         "constraint_class": "nomogram",
         "kv": null,
         "oms_ref": null,
         "market": "RTM",
-        "shadow_price": 37.17951,
-        "shadow_price_abs": 37.17951,
+        "shadow_price": -55.33579,
+        "shadow_price_abs": 55.33579,
         "binding": true,
-        "contingency_id": "PNM1 CLINESCO-DIAMNDTL 345 2",
-        "intervals_published": 3,
+        "contingency_id": "Base Case",
+        "intervals_published": 1,
         "peak": {
-          "shadow_price": 37.17951,
-          "shadow_price_abs": 37.17951,
+          "shadow_price": -55.33579,
+          "shadow_price_abs": 55.33579,
           "binding": true,
-          "interval_start": "2026-11-29T02:30:00-00:00"
+          "interval_start": "2026-11-29T07:45:00-00:00"
+        }
+      }
+    },
+    "7690-COOLWATER_KRAMER_IM_NG": {
+      "constraint_name": "7690-COOLWATER_KRAMER_IM_NG",
+      "constraint_class": "nomogram",
+      "kv": null,
+      "oms_ref": null,
+      "markets": {
+        "RTM": {
+          "interval_start": "2026-11-29T07:45:00-00:00",
+          "interval_end": "2026-11-29T08:00:00-00:00",
+          "constraint_id": "7690-COOLWATER_KRAMER_IM_NG",
+          "constraint_name": "7690-COOLWATER_KRAMER_IM_NG",
+          "constraint_class": "nomogram",
+          "kv": null,
+          "oms_ref": null,
+          "market": "RTM",
+          "shadow_price": -17.4002,
+          "shadow_price_abs": 17.4002,
+          "binding": true,
+          "contingency_id": "Base Case",
+          "intervals_published": 1,
+          "peak": {
+            "shadow_price": -17.4002,
+            "shadow_price_abs": 17.4002,
+            "binding": true,
+            "interval_start": "2026-11-29T07:45:00-00:00"
+          }
+        }
+      },
+      "worst": {
+        "interval_start": "2026-11-29T07:45:00-00:00",
+        "interval_end": "2026-11-29T08:00:00-00:00",
+        "constraint_id": "7690-COOLWATER_KRAMER_IM_NG",
+        "constraint_name": "7690-COOLWATER_KRAMER_IM_NG",
+        "constraint_class": "nomogram",
+        "kv": null,
+        "oms_ref": null,
+        "market": "RTM",
+        "shadow_price": -17.4002,
+        "shadow_price_abs": 17.4002,
+        "binding": true,
+        "contingency_id": "Base Case",
+        "intervals_published": 1,
+        "peak": {
+          "shadow_price": -17.4002,
+          "shadow_price_abs": 17.4002,
+          "binding": true,
+          "interval_start": "2026-11-29T07:45:00-00:00"
         }
       }
     },
@@ -58,46 +129,46 @@
       "oms_ref": null,
       "markets": {
         "RTM": {
-          "interval_start": "2026-11-29T02:30:00-00:00",
-          "interval_end": "2026-11-29T02:45:00-00:00",
+          "interval_start": "2026-11-29T07:45:00-00:00",
+          "interval_end": "2026-11-29T08:00:00-00:00",
           "constraint_id": "7760_DEV_RDB_ALIS",
           "constraint_name": "7760_DEV_RDB_ALIS",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "RTM",
-          "shadow_price": -53.02526,
-          "shadow_price_abs": 53.02526,
+          "shadow_price": -19.92358,
+          "shadow_price_abs": 19.92358,
           "binding": true,
           "contingency_id": "Base Case",
-          "intervals_published": 4,
+          "intervals_published": 1,
           "peak": {
-            "shadow_price": -64.43166,
-            "shadow_price_abs": 64.43166,
+            "shadow_price": -19.92358,
+            "shadow_price_abs": 19.92358,
             "binding": true,
-            "interval_start": "2026-11-29T02:15:00-00:00"
+            "interval_start": "2026-11-29T07:45:00-00:00"
           }
         }
       },
       "worst": {
-        "interval_start": "2026-11-29T02:30:00-00:00",
-        "interval_end": "2026-11-29T02:45:00-00:00",
+        "interval_start": "2026-11-29T07:45:00-00:00",
+        "interval_end": "2026-11-29T08:00:00-00:00",
         "constraint_id": "7760_DEV_RDB_ALIS",
         "constraint_name": "7760_DEV_RDB_ALIS",
         "constraint_class": "nomogram",
         "kv": null,
         "oms_ref": null,
         "market": "RTM",
-        "shadow_price": -53.02526,
-        "shadow_price_abs": 53.02526,
+        "shadow_price": -19.92358,
+        "shadow_price_abs": 19.92358,
         "binding": true,
         "contingency_id": "Base Case",
-        "intervals_published": 4,
+        "intervals_published": 1,
         "peak": {
-          "shadow_price": -64.43166,
-          "shadow_price_abs": 64.43166,
+          "shadow_price": -19.92358,
+          "shadow_price_abs": 19.92358,
           "binding": true,
-          "interval_start": "2026-11-29T02:15:00-00:00"
+          "interval_start": "2026-11-29T07:45:00-00:00"
         }
       }
     },
@@ -108,37 +179,37 @@
       "oms_ref": null,
       "markets": {
         "RTM": {
-          "interval_start": "2026-11-29T02:30:00-00:00",
-          "interval_end": "2026-11-29T02:45:00-00:00",
+          "interval_start": "2026-11-29T08:30:00-00:00",
+          "interval_end": "2026-11-29T08:45:00-00:00",
           "constraint_id": "7820_TL 230S_OVERLOAD_NG",
           "constraint_name": "TL 230S OVERLOAD nomogram",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "RTM",
-          "shadow_price": -92.72801,
-          "shadow_price_abs": 92.72801,
+          "shadow_price": -24.96676,
+          "shadow_price_abs": 24.96676,
           "binding": true,
           "contingency_id": "Base Case",
           "intervals_published": 4,
           "peak": {
-            "shadow_price": -115.21485,
-            "shadow_price_abs": 115.21485,
+            "shadow_price": -128.55255,
+            "shadow_price_abs": 128.55255,
             "binding": true,
-            "interval_start": "2026-11-29T02:00:00-00:00"
+            "interval_start": "2026-11-29T07:45:00-00:00"
           }
         },
         "DAM": {
-          "interval_start": "2026-11-29T02:00:00-00:00",
-          "interval_end": "2026-11-29T03:00:00-00:00",
+          "interval_start": "2026-11-29T08:00:00-00:00",
+          "interval_end": "2026-11-29T09:00:00-00:00",
           "constraint_id": "7820_TL 230S_OVERLOAD_NG",
           "constraint_name": "TL 230S OVERLOAD nomogram",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "DAM",
-          "shadow_price": -52.71387,
-          "shadow_price_abs": 52.71387,
+          "shadow_price": -16.10107,
+          "shadow_price_abs": 16.10107,
           "binding": true,
           "contingency_id": "Base Case",
           "intervals_published": 15,
@@ -151,24 +222,24 @@
         }
       },
       "worst": {
-        "interval_start": "2026-11-29T02:30:00-00:00",
-        "interval_end": "2026-11-29T02:45:00-00:00",
+        "interval_start": "2026-11-29T08:30:00-00:00",
+        "interval_end": "2026-11-29T08:45:00-00:00",
         "constraint_id": "7820_TL 230S_OVERLOAD_NG",
         "constraint_name": "TL 230S OVERLOAD nomogram",
         "constraint_class": "nomogram",
         "kv": null,
         "oms_ref": null,
         "market": "RTM",
-        "shadow_price": -92.72801,
-        "shadow_price_abs": 92.72801,
+        "shadow_price": -24.96676,
+        "shadow_price_abs": 24.96676,
         "binding": true,
         "contingency_id": "Base Case",
         "intervals_published": 4,
         "peak": {
-          "shadow_price": -115.21485,
-          "shadow_price_abs": 115.21485,
+          "shadow_price": -128.55255,
+          "shadow_price_abs": 128.55255,
           "binding": true,
-          "interval_start": "2026-11-29T02:00:00-00:00"
+          "interval_start": "2026-11-29T07:45:00-00:00"
         }
       }
     },
@@ -179,37 +250,37 @@
       "oms_ref": null,
       "markets": {
         "RTM": {
-          "interval_start": "2026-11-29T02:15:00-00:00",
-          "interval_end": "2026-11-29T02:30:00-00:00",
+          "interval_start": "2026-11-29T08:00:00-00:00",
+          "interval_end": "2026-11-29T08:15:00-00:00",
           "constraint_id": "8610_SylmarBNK_N-S_Import_NG",
           "constraint_name": "SylmarBNK N-S Import nomogram",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "RTM",
-          "shadow_price": -21.36591,
-          "shadow_price_abs": 21.36591,
+          "shadow_price": -19.20533,
+          "shadow_price_abs": 19.20533,
           "binding": true,
           "contingency_id": "Base Case",
-          "intervals_published": 3,
+          "intervals_published": 2,
           "peak": {
-            "shadow_price": -23.59861,
-            "shadow_price_abs": 23.59861,
+            "shadow_price": -191.67991,
+            "shadow_price_abs": 191.67991,
             "binding": true,
-            "interval_start": "2026-11-29T02:00:00-00:00"
+            "interval_start": "2026-11-29T07:45:00-00:00"
           }
         },
         "DAM": {
-          "interval_start": "2026-11-29T14:00:00-00:00",
-          "interval_end": "2026-11-29T15:00:00-00:00",
+          "interval_start": "2026-11-29T08:00:00-00:00",
+          "interval_end": "2026-11-29T09:00:00-00:00",
           "constraint_id": "8610_SylmarBNK_N-S_Import_NG",
           "constraint_name": "SylmarBNK N-S Import nomogram",
           "constraint_class": "nomogram",
           "kv": null,
           "oms_ref": null,
           "market": "DAM",
-          "shadow_price": -24.84552,
-          "shadow_price_abs": 24.84552,
+          "shadow_price": -25.95545,
+          "shadow_price_abs": 25.95545,
           "binding": true,
           "contingency_id": "Base Case",
           "intervals_published": 8,
@@ -222,16 +293,16 @@
         }
       },
       "worst": {
-        "interval_start": "2026-11-29T14:00:00-00:00",
-        "interval_end": "2026-11-29T15:00:00-00:00",
+        "interval_start": "2026-11-29T08:00:00-00:00",
+        "interval_end": "2026-11-29T09:00:00-00:00",
         "constraint_id": "8610_SylmarBNK_N-S_Import_NG",
         "constraint_name": "SylmarBNK N-S Import nomogram",
         "constraint_class": "nomogram",
         "kv": null,
         "oms_ref": null,
         "market": "DAM",
-        "shadow_price": -24.84552,
-        "shadow_price_abs": 24.84552,
+        "shadow_price": -25.95545,
+        "shadow_price_abs": 25.95545,
         "binding": true,
         "contingency_id": "Base Case",
         "intervals_published": 8,
@@ -243,123 +314,44 @@
         }
       }
     },
-    "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1": {
-      "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
-      "constraint_class": "branch",
-      "kv": 230,
-      "oms_ref": null,
-      "markets": {
-        "DAM": {
-          "interval_start": "2026-11-29T02:00:00-00:00",
-          "interval_end": "2026-11-29T03:00:00-00:00",
-          "constraint_id": "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1",
-          "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
-          "constraint_class": "branch",
-          "kv": 230,
-          "oms_ref": null,
-          "market": "DAM",
-          "shadow_price": 16.89977,
-          "shadow_price_abs": 16.89977,
-          "binding": true,
-          "contingency_id": "PG1 GATES-LOSBNS_1 500",
-          "intervals_published": 15,
-          "peak": {
-            "shadow_price": 385.60397,
-            "shadow_price_abs": 385.60397,
-            "binding": true,
-            "interval_start": "2026-11-29T20:00:00-00:00"
-          }
-        }
-      },
-      "worst": {
-        "interval_start": "2026-11-29T02:00:00-00:00",
-        "interval_end": "2026-11-29T03:00:00-00:00",
-        "constraint_id": "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1",
-        "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
-        "constraint_class": "branch",
-        "kv": 230,
-        "oms_ref": null,
-        "market": "DAM",
-        "shadow_price": 16.89977,
-        "shadow_price_abs": 16.89977,
-        "binding": true,
-        "contingency_id": "PG1 GATES-LOSBNS_1 500",
-        "intervals_published": 15,
-        "peak": {
-          "shadow_price": 385.60397,
-          "shadow_price_abs": 385.60397,
-          "binding": true,
-          "interval_start": "2026-11-29T20:00:00-00:00"
-        }
-      }
-    },
-    "7690-CONTRL-INYOKN_EXP_NG": {
-      "constraint_name": "INYOKN nomogram",
-      "constraint_class": "nomogram",
-      "kv": null,
-      "oms_ref": null,
-      "markets": {
-        "DAM": {
-          "interval_start": "2026-11-29T02:00:00-00:00",
-          "interval_end": "2026-11-29T03:00:00-00:00",
-          "constraint_id": "7690-CONTRL-INYOKN_EXP_NG",
-          "constraint_name": "INYOKN nomogram",
-          "constraint_class": "nomogram",
-          "kv": null,
-          "oms_ref": null,
-          "market": "DAM",
-          "shadow_price": 0,
-          "shadow_price_abs": 0,
-          "binding": false,
-          "contingency_id": "Base Case",
-          "intervals_published": 24,
-          "peak": {
-            "shadow_price": -45.79632,
-            "shadow_price_abs": 45.79632,
-            "binding": true,
-            "interval_start": "2026-11-29T06:00:00-00:00"
-          }
-        }
-      },
-      "worst": {
-        "interval_start": "2026-11-29T02:00:00-00:00",
-        "interval_end": "2026-11-29T03:00:00-00:00",
-        "constraint_id": "7690-CONTRL-INYOKN_EXP_NG",
-        "constraint_name": "INYOKN nomogram",
-        "constraint_class": "nomogram",
-        "kv": null,
-        "oms_ref": null,
-        "market": "DAM",
-        "shadow_price": 0,
-        "shadow_price_abs": 0,
-        "binding": false,
-        "contingency_id": "Base Case",
-        "intervals_published": 24,
-        "peak": {
-          "shadow_price": -45.79632,
-          "shadow_price_abs": 45.79632,
-          "binding": true,
-          "interval_start": "2026-11-29T06:00:00-00:00"
-        }
-      }
-    },
     "99002_MOE-ELD _500_24042_ELDORDO _500_BR_1 _2": {
       "constraint_name": "MOE-ELD – ELDORDO 500 kV (ckt 1)",
       "constraint_class": "branch",
       "kv": 500,
       "oms_ref": null,
       "markets": {
+        "RTM": {
+          "interval_start": "2026-11-29T08:30:00-00:00",
+          "interval_end": "2026-11-29T08:45:00-00:00",
+          "constraint_id": "99002_MOE-ELD _500_24042_ELDORDO _500_BR_1 _2",
+          "constraint_name": "MOE-ELD – ELDORDO 500 kV (ckt 1)",
+          "constraint_class": "branch",
+          "kv": 500,
+          "oms_ref": null,
+          "market": "RTM",
+          "shadow_price": 16.54712,
+          "shadow_price_abs": 16.54712,
+          "binding": true,
+          "contingency_id": "SD1 NGILA-IVALLY 500",
+          "intervals_published": 3,
+          "peak": {
+            "shadow_price": 80.94693,
+            "shadow_price_abs": 80.94693,
+            "binding": true,
+            "interval_start": "2026-11-29T08:00:00-00:00"
+          }
+        },
         "DAM": {
-          "interval_start": "2026-11-29T02:00:00-00:00",
-          "interval_end": "2026-11-29T03:00:00-00:00",
+          "interval_start": "2026-11-29T08:00:00-00:00",
+          "interval_end": "2026-11-29T09:00:00-00:00",
           "constraint_id": "99002_MOE-ELD _500_24042_ELDORDO _500_BR_1 _2",
           "constraint_name": "MOE-ELD – ELDORDO 500 kV (ckt 1)",
           "constraint_class": "branch",
           "kv": 500,
           "oms_ref": null,
           "market": "DAM",
-          "shadow_price": 105.66245,
-          "shadow_price_abs": 105.66245,
+          "shadow_price": 39.36803,
+          "shadow_price_abs": 39.36803,
           "binding": true,
           "contingency_id": "SD1 NGILA-IVALLY 500",
           "intervals_published": 14,
@@ -372,16 +364,16 @@
         }
       },
       "worst": {
-        "interval_start": "2026-11-29T02:00:00-00:00",
-        "interval_end": "2026-11-29T03:00:00-00:00",
+        "interval_start": "2026-11-29T08:00:00-00:00",
+        "interval_end": "2026-11-29T09:00:00-00:00",
         "constraint_id": "99002_MOE-ELD _500_24042_ELDORDO _500_BR_1 _2",
         "constraint_name": "MOE-ELD – ELDORDO 500 kV (ckt 1)",
         "constraint_class": "branch",
         "kv": 500,
         "oms_ref": null,
         "market": "DAM",
-        "shadow_price": 105.66245,
-        "shadow_price_abs": 105.66245,
+        "shadow_price": 39.36803,
+        "shadow_price_abs": 39.36803,
         "binding": true,
         "contingency_id": "SD1 NGILA-IVALLY 500",
         "intervals_published": 14,
@@ -390,6 +382,56 @@
           "shadow_price_abs": 107.22944,
           "binding": true,
           "interval_start": "2026-11-29T01:00:00-00:00"
+        }
+      }
+    },
+    "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1": {
+      "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
+      "constraint_class": "branch",
+      "kv": 230,
+      "oms_ref": null,
+      "markets": {
+        "DAM": {
+          "interval_start": "2026-11-29T05:00:00-00:00",
+          "interval_end": "2026-11-29T06:00:00-00:00",
+          "constraint_id": "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1",
+          "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
+          "constraint_class": "branch",
+          "kv": 230,
+          "oms_ref": null,
+          "market": "DAM",
+          "shadow_price": 9.41102,
+          "shadow_price_abs": 9.41102,
+          "binding": true,
+          "contingency_id": "PG1 GATES-LOSBNS_1 500",
+          "intervals_published": 15,
+          "peak": {
+            "shadow_price": 385.60397,
+            "shadow_price_abs": 385.60397,
+            "binding": true,
+            "interval_start": "2026-11-29T20:00:00-00:00"
+          }
+        }
+      },
+      "worst": {
+        "interval_start": "2026-11-29T05:00:00-00:00",
+        "interval_end": "2026-11-29T06:00:00-00:00",
+        "constraint_id": "38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1",
+        "constraint_name": "DS AMIGO – PANOCHE 230 kV (ckt 1)",
+        "constraint_class": "branch",
+        "kv": 230,
+        "oms_ref": null,
+        "market": "DAM",
+        "shadow_price": 9.41102,
+        "shadow_price_abs": 9.41102,
+        "binding": true,
+        "contingency_id": "PG1 GATES-LOSBNS_1 500",
+        "intervals_published": 15,
+        "peak": {
+          "shadow_price": 385.60397,
+          "shadow_price_abs": 385.60397,
+          "binding": true,
+          "interval_start": "2026-11-29T20:00:00-00:00"
         }
       }
     },
