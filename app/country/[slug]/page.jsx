@@ -186,6 +186,26 @@ export default async function CountryPage({ params }) {
             if (fuel.petrolNet != null) s += ` — and roughly ${Math.round(((fuel.petrol - fuel.petrolNet) / fuel.petrol) * 100)}% of that pump price is duties and VAT`;
             parts.push(s + ".");
           }
+          // Change since 2019 for each country, ranked against the others with history.
+          const histAll = loadEnergyHistory().series || {};
+          const sinceChange = (geo, key) => {
+            const pts = (histAll[geo]?.[key] || []).filter(([p, v]) => v != null && Number(String(p).slice(0, 4)) >= 2019);
+            if (pts.length < 2) return null;
+            const [p0, v0] = pts[0], [p1, v1] = pts[pts.length - 1];
+            return { p0, v0, p1, v1, pct: (v1 / v0 - 1) * 100 };
+          };
+          const trendFor = (key, label, unit) => {
+            const mine = sinceChange(country.geo, key);
+            if (!mine) return null;
+            const all = Object.keys(histAll).map((g) => [g, sinceChange(g, key)]).filter(([, t]) => t).map(([g, t]) => [g, t.pct]).sort((a, b) => b[1] - a[1]);
+            const r = all.findIndex(([g]) => g === country.geo) + 1;
+            const dir = mine.pct >= 0 ? "risen" : "fallen";
+            return `${label} has ${dir} ${Math.abs(mine.pct).toFixed(0)}% since ${mine.p0.slice(0, 4)}, from ${usd(mine.v0)} to ${usd(mine.v1)} ${unit} — ranked ${ord(r)} of ${all.length} countries for price change (1st = biggest rise).`;
+          };
+          const tE = trendFor("elecRes", "Household electricity", "per kWh");
+          const tG = trendFor("gasRes", "Household gas", "per kWh");
+          if (tE) parts.push(tE);
+          if (tG) parts.push(tG);
           if (powerMix && powerMix.ren != null && powerMix.ci != null) {
             parts.push(`Behind the meter, ${Math.round(powerMix.ren)}% of ${country.geo}'s electricity came from renewables in ${powerMix.year}, with grid carbon intensity around ${Math.round(powerMix.ci)} gCO₂ per kWh.`);
           }
