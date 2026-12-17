@@ -7,9 +7,8 @@ import Link from "next/link";
 
 const SITE = "https://voltlas.com";
 const YEAR = new Date().getFullYear();
-// Change this to whatever alias you set up; point it at your inbox via your
-// registrar's free email forwarding (e.g. Namecheap → hello@voltlas.com).
-const CONTACT_EMAIL = "hello@voltlas.com";
+// Feedback goes through GitHub Issues, so no email address is published.
+const FEEDBACK_URL = "https://github.com/Daz-efx/voltlas/issues/new/choose";
 const LICENSE = "https://creativecommons.org/licenses/by/4.0/";
 
 export const metadata = {
@@ -30,6 +29,9 @@ const SOURCES = [
   ["Statistics Canada", "Monthly average retail gasoline and diesel prices for Canada and major cities (table 18-10-0001). StatCan Open Licence."],
   ["Comisi\u00f3n Reguladora de Energ\u00eda (CRE)", "Mexico's official station-level pump prices for gasoline and diesel, aggregated to a national median. Mexican open-data licence."],
   ["Ember", "Electricity generation mix (share by source) and carbon intensity per country, from Ember's yearly electricity data (which aggregates EIA, Eurostat, UN and national statistics). CC BY 4.0."],
+  ["European Central Bank (ECB)", "Reference exchange rates used to convert local-currency prices to US dollars."],
+  ["CAISO OASIS", "California ISO market data: transmission constraint shadow prices, outages and nomograms, used for the congestion monitor."],
+  ["ERCOT", "Texas grid market data: settlement point and day-ahead prices, used for the ERCOT congestion page."],
   ["World Bank \u201cPink Sheet\u201d", "Monthly metals, precious metals, and agricultural commodity prices (the Prospects Group commodity data)."],
 ];
 
@@ -42,8 +44,8 @@ export default function AboutPage() {
         name: "Voltlas",
         url: SITE,
         description: "An independent, ad-free tracker of global energy, fuel and commodity prices built entirely on free official sources.",
-        founder: { "@type": "Person", name: "Fela Odeyemi", jobTitle: "Power-sector engineer", address: { "@type": "PostalAddress", addressRegion: "California", addressLocality: "San Francisco Bay Area", addressCountry: "US" } },
-        contactPoint: { "@type": "ContactPoint", email: CONTACT_EMAIL, contactType: "feedback" },
+        founder: { "@type": "Person", name: "Fela Odeyemi", jobTitle: "Founder and web developer", address: { "@type": "PostalAddress", addressLocality: "San Francisco Bay Area", addressRegion: "California", addressCountry: "US" } },
+        contactPoint: { "@type": "ContactPoint", url: FEEDBACK_URL, contactType: "feedback" },
       },
       {
         "@type": "AboutPage",
@@ -80,7 +82,7 @@ export default function AboutPage() {
 
         <H2>Independent &amp; ad-free</H2>
         <p style={{ color: C.dim, fontSize: 15, lineHeight: 1.7 }}>
-          Voltlas is an independent project — founded, built, and maintained by Fela Odeyemi, Ph.D, a power-sector engineer based in the San Francisco Bay Area. There are no ads, no paid placements, and no licensed or proprietary data feeds — just public official data, presented plainly. That independence is the point: the value here is trustworthy numbers from sources you can verify yourself.
+          Voltlas is an independent project — founded, built, and maintained by Fela Odeyemi, Ph.D., who is also the site's web developer and is based in the San Francisco Bay Area. There are no ads, no paid placements, and no licensed or proprietary data feeds — just public official data, presented plainly. That independence is the point: the value here is trustworthy numbers from sources you can verify yourself.
         </p>
 
         <H2>Where the data comes from</H2>
@@ -102,9 +104,9 @@ export default function AboutPage() {
 
         <H2>Contact &amp; corrections</H2>
         <p style={{ color: C.dim, fontSize: 15, lineHeight: 1.7 }}>
-          Spotted a number that looks wrong, a source that's gone stale, or have a suggestion? That feedback is genuinely useful and helps keep the data honest. Email{" "}
-          <a href={`mailto:${CONTACT_EMAIL}?subject=Voltlas%20feedback`} style={{ ...link, font: "600 15px 'IBM Plex Mono',monospace" }}>{CONTACT_EMAIL}</a>{" "}
-          — for corrections, it helps to include the country or commodity and what you'd expect to see.
+          Spotted a number that looks wrong, a source that's gone stale, or have a suggestion? That feedback is genuinely useful and helps keep the data honest. Report it on{" "}
+          <a href={FEEDBACK_URL} style={link} target="_blank" rel="noopener noreferrer">GitHub Issues</a>{" "}
+          — for corrections, it helps to include the country or commodity and what you'd expect to see. You'll need a free GitHub account to post.
         </p>
 
         <section style={{ marginTop: 36, paddingTop: 18, borderTop: `1px solid ${C.line}`, fontSize: 12, color: C.dim, lineHeight: 1.7 }}>
