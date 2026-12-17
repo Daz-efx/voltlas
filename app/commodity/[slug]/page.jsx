@@ -175,6 +175,25 @@ export default async function CommodityPage({ params }) {
         )}
 
         <h2 style={{ font: "800 20px 'Saira Condensed',sans-serif", textTransform: "uppercase", letterSpacing: ".04em", margin: "34px 0 8px" }}>About this price</h2>
+        {(() => {
+          // 12-month change from the monthly history, ranked against every commodity with history.
+          const ord = (n) => { const sfx = ["th", "st", "nd", "rd"], v = n % 100; return n + (sfx[(v - 20) % 10] || sfx[v] || sfx[0]); };
+          const change = (pts) => (pts.length < 13 ? null : (pts[pts.length - 1][1] / pts[pts.length - 13][1] - 1) * 100);
+          const pts = series?.points || [];
+          const mine = change(pts);
+          if (mine == null) return null;
+          const all = Object.values(loadData().hist.series || {})
+            .map((sr) => [sr.name, change(sr.points || [])])
+            .filter(([, v]) => v != null)
+            .sort((a, b) => b[1] - a[1]);
+          const r = all.findIndex(([n]) => n === row.name) + 1;
+          const last = pts[pts.length - 1], prior = pts[pts.length - 13];
+          return (
+            <p style={{ color: C.text, fontSize: 14.5, lineHeight: 1.65, marginTop: 18 }}>
+              {row.name} has {mine >= 0 ? "risen" : "fallen"} {Math.abs(mine).toFixed(0)}% over the 12 months to {fmtCode(last[0])}, from {fmtNum(prior[1])} to {fmtNum(last[1])} {perUnit(row.unit)}. That ranks it {ord(r)} of {all.length} commodities for price change (1st = biggest rise).
+            </p>
+          );
+        })()}
         <p style={{ color: C.dim, fontSize: 14.5, lineHeight: 1.7 }}>
           The {row.name} price shown is the benchmark figure published by {row.source}, in {row.unit}{n ? `, with monthly history back to ${String(pts[0][0]).slice(0, 4)}` : ""}. Figures are end-of-period benchmark prices, not retail or futures quotes, and are updated as each source releases new data. Where a price is converted to US dollars, recent reference exchange rates are used.{" "}
           <Link href="/about" style={{ color: C.accent, textDecoration: "none", borderBottom: `1px solid ${C.line}` }}>Full methodology &amp; sources →</Link>
