@@ -1,79 +1,36 @@
 {
-  "updated_at": "2026-12-30T11:41:13.260Z",
+  "updated_at": "2026-12-30T14:02:37.429Z",
   "constraints": {
-    "LDWP_IPP_NORTH": {
-      "constraint_name": "LDWP_IPP_NORTH",
-      "markets": {
-        "RTM": {
-          "interval_start": "2026-12-30T11:30:00-00:00",
-          "interval_end": "2026-12-30T11:45:00-00:00",
-          "constraint_id": "LDWP_IPP_NORTH",
-          "constraint_name": "LDWP_IPP_NORTH",
-          "market": "RTM",
-          "shadow_price": -15.21716,
-          "shadow_price_abs": 15.21716,
-          "binding": true,
-          "contingency_id": "Base Case",
-          "ti_direction": "E",
-          "intervals_published": 4,
-          "peak": {
-            "shadow_price": -45.27103,
-            "shadow_price_abs": 45.27103,
-            "binding": true,
-            "interval_start": "2026-12-30T10:45:00-00:00"
-          }
-        }
-      },
-      "worst": {
-        "interval_start": "2026-12-30T11:30:00-00:00",
-        "interval_end": "2026-12-30T11:45:00-00:00",
-        "constraint_id": "LDWP_IPP_NORTH",
-        "constraint_name": "LDWP_IPP_NORTH",
-        "market": "RTM",
-        "shadow_price": -15.21716,
-        "shadow_price_abs": 15.21716,
-        "binding": true,
-        "contingency_id": "Base Case",
-        "ti_direction": "E",
-        "intervals_published": 4,
-        "peak": {
-          "shadow_price": -45.27103,
-          "shadow_price_abs": 45.27103,
-          "binding": true,
-          "interval_start": "2026-12-30T10:45:00-00:00"
-        }
-      }
-    },
     "PALOVRDE_ITC": {
       "constraint_name": "PALOVRDE_ITC",
       "markets": {
         "RTM": {
-          "interval_start": "2026-12-30T11:30:00-00:00",
-          "interval_end": "2026-12-30T11:45:00-00:00",
+          "interval_start": "2026-12-30T13:45:00-00:00",
+          "interval_end": "2026-12-30T14:00:00-00:00",
           "constraint_id": "PALOVRDE_ITC",
           "constraint_name": "PALOVRDE_ITC",
           "market": "RTM",
-          "shadow_price": -0.0024,
-          "shadow_price_abs": 0.0024,
+          "shadow_price": -0.0012,
+          "shadow_price_abs": 0.0012,
           "binding": false,
           "contingency_id": "Base Case",
           "ti_direction": "I",
-          "intervals_published": 4,
+          "intervals_published": 2,
           "peak": {
-            "shadow_price": -0.0024,
-            "shadow_price_abs": 0.0024,
+            "shadow_price": -0.0012,
+            "shadow_price_abs": 0.0012,
             "binding": false,
-            "interval_start": "2026-12-30T11:00:00-00:00"
+            "interval_start": "2026-12-30T13:30:00-00:00"
           }
         },
         "DAM": {
-          "interval_start": "2026-12-30T11:00:00-00:00",
-          "interval_end": "2026-12-30T12:00:00-00:00",
+          "interval_start": "2026-12-30T14:00:00-00:00",
+          "interval_end": "2026-12-30T15:00:00-00:00",
           "constraint_id": "PALOVRDE_ITC",
           "constraint_name": "PALOVRDE_ITC",
           "market": "DAM",
-          "shadow_price": -7.03511,
-          "shadow_price_abs": 7.03511,
+          "shadow_price": -10.75754,
+          "shadow_price_abs": 10.75754,
           "binding": true,
           "contingency_id": "Base Case",
           "ti_direction": "I",
@@ -87,13 +44,13 @@
         }
       },
       "worst": {
-        "interval_start": "2026-12-30T11:00:00-00:00",
-        "interval_end": "2026-12-30T12:00:00-00:00",
+        "interval_start": "2026-12-30T14:00:00-00:00",
+        "interval_end": "2026-12-30T15:00:00-00:00",
         "constraint_id": "PALOVRDE_ITC",
         "constraint_name": "PALOVRDE_ITC",
         "market": "DAM",
-        "shadow_price": -7.03511,
-        "shadow_price_abs": 7.03511,
+        "shadow_price": -10.75754,
+        "shadow_price_abs": 10.75754,
         "binding": true,
         "contingency_id": "Base Case",
         "ti_direction": "I",
@@ -103,49 +60,6 @@
           "shadow_price_abs": 20.47614,
           "binding": true,
           "interval_start": "2026-12-30T16:00:00-00:00"
-        }
-      }
-    },
-    "TEPC_BA_EXP_ITC": {
-      "constraint_name": "TEPC_BA_EXP_ITC",
-      "markets": {
-        "RTM": {
-          "interval_start": "2026-12-30T11:00:00-00:00",
-          "interval_end": "2026-12-30T11:15:00-00:00",
-          "constraint_id": "TEPC_BA_EXP_ITC",
-          "constraint_name": "TEPC_BA_EXP_ITC",
-          "market": "RTM",
-          "shadow_price": -2.69727,
-          "shadow_price_abs": 2.69727,
-          "binding": true,
-          "contingency_id": "Base Case",
-          "ti_direction": "E",
-          "intervals_published": 1,
-          "peak": {
-            "shadow_price": -2.69727,
-            "shadow_price_abs": 2.69727,
-            "binding": true,
-            "interval_start": "2026-12-30T11:00:00-00:00"
-          }
-        }
-      },
-      "worst": {
-        "interval_start": "2026-12-30T11:00:00-00:00",
-        "interval_end": "2026-12-30T11:15:00-00:00",
-        "constraint_id": "TEPC_BA_EXP_ITC",
-        "constraint_name": "TEPC_BA_EXP_ITC",
-        "market": "RTM",
-        "shadow_price": -2.69727,
-        "shadow_price_abs": 2.69727,
-        "binding": true,
-        "contingency_id": "Base Case",
-        "ti_direction": "E",
-        "intervals_published": 1,
-        "peak": {
-          "shadow_price": -2.69727,
-          "shadow_price_abs": 2.69727,
-          "binding": true,
-          "interval_start": "2026-12-30T11:00:00-00:00"
         }
       }
     },
@@ -368,13 +282,13 @@
       "constraint_name": "PINALCENT500_ITC",
       "markets": {
         "DAM": {
-          "interval_start": "2026-12-30T11:00:00-00:00",
-          "interval_end": "2026-12-30T12:00:00-00:00",
+          "interval_start": "2026-12-30T14:00:00-00:00",
+          "interval_end": "2026-12-30T15:00:00-00:00",
           "constraint_id": "PINALCENT500_ITC",
           "constraint_name": "PINALCENT500_ITC",
           "market": "DAM",
-          "shadow_price": -24.97412,
-          "shadow_price_abs": 24.97412,
+          "shadow_price": -19.09784,
+          "shadow_price_abs": 19.09784,
           "binding": true,
           "contingency_id": "Base Case",
           "ti_direction": "I",
@@ -388,13 +302,13 @@
         }
       },
       "worst": {
-        "interval_start": "2026-12-30T11:00:00-00:00",
-        "interval_end": "2026-12-30T12:00:00-00:00",
+        "interval_start": "2026-12-30T14:00:00-00:00",
+        "interval_end": "2026-12-30T15:00:00-00:00",
         "constraint_id": "PINALCENT500_ITC",
         "constraint_name": "PINALCENT500_ITC",
         "market": "DAM",
-        "shadow_price": -24.97412,
-        "shadow_price_abs": 24.97412,
+        "shadow_price": -19.09784,
+        "shadow_price_abs": 19.09784,
         "binding": true,
         "contingency_id": "Base Case",
         "ti_direction": "I",
